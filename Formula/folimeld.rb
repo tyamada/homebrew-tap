@@ -1,9 +1,9 @@
 class Folimeld < Formula
   desc "Visual PDF page editor"
   homepage "https://github.com/tyamada/Folimeld"
-  url "https://github.com/tyamada/Folimeld/releases/download/macos-source-v0.3.3/folimeld-0.3.3-source.tar.gz"
-  version "0.3.3"
-  sha256 "cb6dc0035f474aa8d25bf9cd9770c162b7cf9b912ff78a3ff9bdd7ed82a39c33"
+  url "https://github.com/tyamada/Folimeld/releases/download/macos-source-v0.3.5/folimeld-0.3.5-source.tar.gz"
+  version "0.3.5"
+  sha256 "1602b462fc76fe40c0569479f3985df1c72e729967e35b23ded0b1a650c59ee2"
   license "AGPL-3.0-only"
 
   depends_on "python@3.14"
@@ -57,7 +57,7 @@ class Folimeld < Formula
 
   def install
     app = libexec/"app"
-    app.install "main.py", "folimeld", "assets", "locales", "licenses", "LICENSE"
+    app.install "main.py", "launch_homebrew.py", "folimeld", "assets", "locales", "licenses", "LICENSE"
 
     system Formula["python@3.14"].opt_bin/"python3.14", "-m", "venv", libexec
     mkdir "wheelhouse" do
@@ -82,7 +82,7 @@ class Folimeld < Formula
 
     (bin/"folimeld").write <<~SH
       #!/bin/sh
-      exec "#{libexec}/bin/python" "#{app}/main.py" "$@"
+      exec "#{libexec}/bin/python" "#{app}/launch_homebrew.py" "$@"
     SH
   end
 
