@@ -1,9 +1,9 @@
 class Folimeld < Formula
   desc "Visual PDF page editor"
   homepage "https://github.com/tyamada/Folimeld"
-  url "https://github.com/tyamada/Folimeld/releases/download/macos-source-v0.3.11/folimeld-0.3.11-source.tar.gz"
-  version "0.3.11"
-  sha256 "82758338b774f596a1bd66cd2809a6e4854cc97ff99985ed9416d4a8a4e8deea"
+  url "https://github.com/tyamada/Folimeld/releases/download/macos-source-v0.4.0/folimeld-0.4.0-source.tar.gz"
+  version "0.4.0"
+  sha256 "abeab87b77ae1c1484d663f3631a196b121d2fab06a5058be417aa8dd91c1def"
   license "AGPL-3.0-only"
 
   depends_on "python@3.14"
